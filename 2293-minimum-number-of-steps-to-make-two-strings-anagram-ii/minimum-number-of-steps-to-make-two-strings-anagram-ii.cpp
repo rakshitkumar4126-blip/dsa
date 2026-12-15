@@ -11,7 +11,7 @@ public:
         }
        int ans=0;
        for(int i=97;i<=122;i++){
-    ans+=abs(m1[i]-m2[i]);
+    ans+=abs(m1[i]-m2[i]);//saare character ka hi dekh liya
 }
         return ans;
     }
